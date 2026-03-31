@@ -1,0 +1,1 @@
+- Beispieleingabe (beispieleingabe): vorname[string/text], nachname[string/text], email[string/email], telefon[string/tel], geburtsdatum[date/date], bemerkungen[string/textarea]
